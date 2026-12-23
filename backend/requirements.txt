@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+supabase
+python-dotenv
+pymupdf
+google-generativeai
+pytesseract
+pillow
+scikit-learn
+joblib
+pandas

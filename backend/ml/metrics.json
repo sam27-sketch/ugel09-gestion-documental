@@ -1,0 +1,59 @@
+{
+  "modelo_ganador": "LinearSVC_Calibrado",
+  "algoritmo_legible": "TF-IDF + SVM Lineal (CalibratedClassifierCV)",
+  "total_muestras": 125,
+  "clases": [
+    "expediente",
+    "informe",
+    "memorando",
+    "oficio",
+    "resolucion"
+  ],
+  "accuracy_test": 1.0,
+  "f1_macro_test": 1.0,
+  "f1_cv_5fold": 1.0,
+  "comparativa_modelos": {
+    "LinearSVC_Calibrado": {
+      "accuracy_test": 1.0,
+      "f1_macro_test": 1.0,
+      "f1_cv_5fold": 1.0
+    },
+    "LogisticRegression": {
+      "accuracy_test": 1.0,
+      "f1_macro_test": 1.0,
+      "f1_cv_5fold": 0.9898
+    },
+    "MultinomialNB": {
+      "accuracy_test": 1.0,
+      "f1_macro_test": 1.0,
+      "f1_cv_5fold": 0.9482
+    }
+  },
+  "reporte_por_clase": {
+    "expediente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "informe": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "memorando": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "oficio": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "resolucion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    }
+  }
+}

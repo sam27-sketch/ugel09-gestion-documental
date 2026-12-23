@@ -1,0 +1,92 @@
+/* =====================================================================
+   UGEL 09 · Variables institucionales y resets globales (CSS Puro)
+   ===================================================================== */
+
+:root {
+  --ink: #0B1F33;
+  --ink-2: #12304B;
+  --ink-3: #1C4266;
+  --teal: #0E7C86;
+  --teal-dark: #0A5F67;
+  --teal-soft: #D5EEF0;
+  --scan: #37E2C8;
+  --hl: #FFD866;
+  --hl-soft: #FFF3C7;
+
+  --paper: #F3F6F8;
+  --surface: #FFFFFF;
+  --line: #DAE1E7;
+  --line-strong: #B9C5CF;
+  --text: #0F1E2B;
+  --text-soft: #55687A;
+
+  --danger: #C8323C;
+  --danger-soft: #FBE3E5;
+
+  --t-oficio: #2457D6;
+  --t-oficio-soft: #E0E8FB;
+  --t-informe: #7C3AED;
+  --t-informe-soft: #EDE9FE;
+  --t-resolucion: #C8323C;
+  --t-resolucion-soft: #FBE3E5;
+  --t-expediente: #A86A00;
+  --t-expediente-soft: #FFEFC9;
+  --t-memorando: #1B7F55;
+  --t-memorando-soft: #D9F1E5;
+
+  --font-display: "Bricolage Grotesque", "Trebuchet MS", sans-serif;
+  --font-body: "Instrument Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0ms !important;
+  }
+}
